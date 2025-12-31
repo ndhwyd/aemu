@@ -1,0 +1,2 @@
+# aemu
+macOS Android Emulator
